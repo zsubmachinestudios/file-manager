@@ -1,3 +1,5 @@
+<img width="1366" height="768" alt="file" src="https://github.com/user-attachments/assets/07c89335-89c1-4afc-b3f1-fd845d702aa1" />
+
 # ADB Wireless File Manager 📂📡
 
 Manage your Android smartphone files just like a desktop file manager—**wirelessly, at full local Wi-Fi speed, and 100% offline.**
